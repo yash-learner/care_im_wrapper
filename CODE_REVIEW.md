@@ -1,5 +1,11 @@
 # care_im_wrapper — code review
 
+> **Superseded as the current-tree picture.** Several P0s in this document have since been
+> fixed (flush-in-atomic, template list auth, facility-wide event auth, stale dispatch
+> claims, live-call guard, picker Back-row reservation, provider-neutral send errors).
+> For an audit of the trees as of 24 August 2026, see [`notes/senior-review.md`](notes/senior-review.md).
+> The findings below are kept as history of what was checked and what was withdrawn.
+
 Whole-repo audit of the plugin backend (`care_im_wrapper`) and frontend (`care_im_wrapper_fe`),
 judged against CARE core and care_fe conventions.
 
